@@ -1,0 +1,13 @@
+.venv/
+venv/
+__pycache__/
+.pytest_cache/
+.ruff_cache/
+.ipynb_checkpoints/
+*.py[cod]
+*.log
+.env
+.DS_Store
+data/raw/*.zip
+data/raw/*.csv
+data/processed/*.parquet

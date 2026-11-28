@@ -1,0 +1,96 @@
+# Methodology
+
+[Back to README](../README.md) · [Data Dictionary](DATA_DICTIONARY.md) · [Model Documentation](MODEL_DOCUMENTATION.md)
+
+## 1. Source preparation
+
+The pipeline loads the wide WDI table and country metadata as UTF-8-signed CSV files. It filters 25 verified indicator codes, retains 1960–2025 year columns and melts the table into country-indicator-year observations.
+
+The cleaned panel is reconstructed with `country_code`, `country_name`, `year`, region, income group and indicator values. Source duplicate keys are rejected. The country-year panel also rejects duplicate keys, invalid years and missing country codes.
+
+## 2. Economy eligibility
+
+Country names and codes are joined to `WDICountry.csv`. A row remains in the primary panel only when both region and income-group fields are populated. This excludes regional aggregates, income aggregates and special entities represented in the WDI country table.
+
+The resulting primary panel contains 217 economies and 14,322 rows. Country metadata should be interpreted as a release-specific snapshot, not a historical series of income classifications.
+
+## 3. Missingness policy
+
+Missing values remain `NaN` in processed data. EconScope does not:
+
+- Interpolate values between observations.
+- Forward-fill or backward-fill historical observations.
+- Replace missingness with zero.
+- Remove outliers automatically.
+
+Missingness is summarized by indicator and country and is used to define eligible samples for each analysis. ML preprocessing retains missing predictor values until a training-fitted median imputer is applied.
+
+## 4. Exploratory and growth analysis
+
+Descriptive work reports counts, distributions, medians, means and standard deviations. Growth trends use observed GDP growth records and are aggregated only for years and regions with available values.
+
+Decade statistics summarize country-year observations. Country volatility uses the standard deviation of observed GDP growth for each economy. No identical economic event is assumed to affect every country.
+
+## 5. Statistical analysis
+
+The project uses:
+
+- Pearson correlation for linear association.
+- Spearman correlation for rank association.
+- Kruskal-Wallis tests for non-parametric group comparisons.
+- Robust OLS with heteroskedasticity-consistent covariance for an illustrative growth regression.
+- Benjamini-Hochberg correction across related pairwise correlation tests.
+
+Correlation does not establish causality. Regressions should be read as associational models subject to autocorrelation and structural differences between countries and years.
+
+The analysis reports sample sizes and p-values where tests are displayed. Effect magnitude and sample scale should be considered alongside statistical significance.
+
+## 6. Clustering
+
+Country-level features are summarized over 2010–2019. The method computes country means for GDP growth, constant GDP per capita, inflation, unemployment, trade share, FDI share, capital formation, population growth and life expectancy.
+
+Countries with missing complete-feature observations are removed for this clustering sample. Feature values are standardized using `StandardScaler`, and K-Means is evaluated for k=2 through k=8 using silhouette score. The implemented research result uses k=4.
+
+PCA is used only for two-dimensional visualization. Cluster profiles and membership are displayed for economic interpretation. They are not official WDI classifications.
+
+## 7. Target and lag construction
+
+For a prediction row in country c and year t:
+
+- `target_gdp_growth_next_year = gdp_growth[c, t + 1]`
+- GDP-growth lag 1 is `gdp_growth[c, t - 1]`
+- GDP-growth lag 2 is `gdp_growth[c, t - 2]`
+- Other predictor lags use the value in `year t - 1`
+
+Joins require matching country codes and exact calendar years. A missing calendar year does not pull a value from a neighboring year.
+
+The ML table drops rows only when the next-year target is missing. Predictor missingness is allowed and handled by preprocessing.
+
+## 8. Chronological validation
+
+The target-year split is fixed:
+
+| Partition | Target years |
+|---|---|
+| Training | 1961–2014 |
+| Validation | 2015–2019 |
+| Test | 2020–2025 |
+
+No random shuffle is used for the primary evaluation. Validation data are used for model selection. Test data are excluded until final evaluation. Test preprocessing is applied through fitted training/validation pipelines only.
+
+## 9. Baselines and models
+
+The baseline models use the training historical mean and previous-year GDP growth. Candidate models are:
+
+- Linear Regression
+- Ridge Regression
+- Random Forest Regressor
+- HistGradientBoosting Regressor
+
+Linear regression and ridge use standardized numeric predictors after training-fitted median imputation. Tree models receive median-imputed predictors through their preprocessing pipeline.
+
+## 10. Evaluation
+
+Primary metrics are MAE, RMSE and R². Actual-versus-predicted and residual plots diagnose test behavior. Group metrics are also generated by target year and income group.
+
+A lower MAE or RMSE and a higher R² are preferable, but R² can be negative. Negative R² indicates performance worse than a constant training mean on the evaluation sample.

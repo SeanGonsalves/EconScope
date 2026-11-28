@@ -1,0 +1,218 @@
+country_code,country_name,long_name,region,income_group,currency_unit,wb2_code
+ABW,Aruba,Aruba,Latin America & Caribbean,High income,Aruban florin,AW
+AFG,Afghanistan,Islamic State of Afghanistan,Middle East & North Africa,Low income,Afghan afghani,AF
+AGO,Angola,People's Republic of Angola,Sub-Saharan Africa,Lower middle income,Angolan kwanza,AO
+ALB,Albania,Republic of Albania,Europe & Central Asia,Upper middle income,Albanian lek,AL
+AND,Andorra,Principality of Andorra,Europe & Central Asia,High income,Euro,AD
+ARE,United Arab Emirates,United Arab Emirates,Middle East & North Africa,High income,U.A.E. dirham,AE
+ARG,Argentina,Argentine Republic,Latin America & Caribbean,Upper middle income,Argentine peso,AR
+ARM,Armenia,Republic of Armenia,Europe & Central Asia,Upper middle income,Armenian dram,AM
+ASM,American Samoa,American Samoa,East Asia & Pacific,High income,U.S. dollar,AS
+ATG,Antigua and Barbuda,Antigua and Barbuda,Latin America & Caribbean,High income,East Caribbean dollar,AG
+AUS,Australia,Commonwealth of Australia,East Asia & Pacific,High income,Australian dollar,AU
+AUT,Austria,Republic of Austria,Europe & Central Asia,High income,Euro,AT
+AZE,Azerbaijan,Republic of Azerbaijan,Europe & Central Asia,Upper middle income,New Azeri manat,AZ
+BDI,Burundi,Republic of Burundi,Sub-Saharan Africa,Low income,Burundi franc,BI
+BEL,Belgium,Kingdom of Belgium,Europe & Central Asia,High income,Euro,BE
+BEN,Benin,Republic of Benin,Sub-Saharan Africa,Lower middle income,West African CFA franc,BJ
+BFA,Burkina Faso,Burkina Faso,Sub-Saharan Africa,Low income,West African CFA franc,BF
+BGD,Bangladesh,People's Republic of Bangladesh,South Asia,Lower middle income,Bangladeshi taka,BD
+BGR,Bulgaria,Republic of Bulgaria,Europe & Central Asia,High income,Euro,BG
+BHR,Bahrain,Kingdom of Bahrain,Middle East & North Africa,High income,Bahraini dinar,BH
+BHS,"Bahamas, The",Commonwealth of The Bahamas,Latin America & Caribbean,High income,Bahamian dollar,BS
+BIH,Bosnia and Herzegovina,Bosnia and Herzegovina,Europe & Central Asia,Upper middle income,Bosnia and Herzegovina convertible mark,BA
+BLR,Belarus,Republic of Belarus,Europe & Central Asia,Upper middle income,Belarusian rubel,BY
+BLZ,Belize,Belize,Latin America & Caribbean,Upper middle income,Belize dollar,BZ
+BMU,Bermuda,The Bermudas,North America,High income,Bermuda dollar,BM
+BOL,Bolivia,Plurinational State of Bolivia,Latin America & Caribbean,Lower middle income,Bolivian Boliviano,BO
+BRA,Brazil,Federative Republic of Brazil,Latin America & Caribbean,Upper middle income,Brazilian real,BR
+BRB,Barbados,Barbados,Latin America & Caribbean,High income,Barbados dollar,BB
+BRN,Brunei Darussalam,Brunei Darussalam,East Asia & Pacific,High income,Brunei dollar,BN
+BTN,Bhutan,Kingdom of Bhutan,South Asia,Lower middle income,Bhutanese ngultrum,BT
+BWA,Botswana,Republic of Botswana,Sub-Saharan Africa,Upper middle income,Botswana pula,BW
+CAF,Central African Republic,Central African Republic,Sub-Saharan Africa,Low income,Central African CFA franc,CF
+CAN,Canada,Canada,North America,High income,Canadian dollar,CA
+CHE,Switzerland,Switzerland,Europe & Central Asia,High income,Swiss franc,CH
+CHI,Channel Islands,Channel Islands,Europe & Central Asia,High income,Pound sterling,JG
+CHL,Chile,Republic of Chile,Latin America & Caribbean,High income,Chilean peso,CL
+CHN,China,People's Republic of China,East Asia & Pacific,Upper middle income,Chinese yuan,CN
+CIV,Côte d'Ivoire,Republic of Côte d'Ivoire,Sub-Saharan Africa,Lower middle income,West African CFA franc,CI
+CMR,Cameroon,Republic of Cameroon,Sub-Saharan Africa,Lower middle income,Central African CFA franc,CM
+COD,"Congo, Dem. Rep.",Democratic Republic of the Congo,Sub-Saharan Africa,Low income,Congolese franc,ZR
+COG,"Congo, Rep.",Republic of Congo,Sub-Saharan Africa,Lower middle income,Central African CFA franc,CG
+COL,Colombia,Republic of Colombia,Latin America & Caribbean,Upper middle income,Colombian peso,CO
+COM,Comoros,Union of the Comoros,Sub-Saharan Africa,Lower middle income,Comorian franc,KM
+CPV,Cabo Verde,Republic of Cabo Verde,Sub-Saharan Africa,Upper middle income,Cabo Verde escudo,CV
+CRI,Costa Rica,Republic of Costa Rica,Latin America & Caribbean,High income,Costa Rican colon,CR
+CUB,Cuba,Republic of Cuba,Latin America & Caribbean,Upper middle income,Cuban peso,CU
+CUW,Curaçao,Curaçao,Latin America & Caribbean,High income,Netherlands Antillean guilder,CW
+CYM,Cayman Islands,Cayman Islands,Latin America & Caribbean,High income,Cayman Islands dollar,KY
+CYP,Cyprus,Republic of Cyprus,Europe & Central Asia,High income,Euro,CY
+CZE,Czechia,Czech Republic,Europe & Central Asia,High income,Czech koruna,CZ
+DEU,Germany,Federal Republic of Germany,Europe & Central Asia,High income,Euro,DE
+DJI,Djibouti,Republic of Djibouti,Middle East & North Africa,Lower middle income,Djibouti franc,DJ
+DMA,Dominica,Commonwealth of Dominica,Latin America & Caribbean,Upper middle income,East Caribbean dollar,DM
+DNK,Denmark,Kingdom of Denmark,Europe & Central Asia,High income,Danish krone,DK
+DOM,Dominican Republic,Dominican Republic,Latin America & Caribbean,Upper middle income,Dominican peso,DO
+DZA,Algeria,People's Democratic Republic of Algeria,Middle East & North Africa,Upper middle income,Algerian dinar,DZ
+ECU,Ecuador,Republic of Ecuador,Latin America & Caribbean,Upper middle income,U.S. dollar,EC
+EGY,"Egypt, Arab Rep.",Arab Republic of Egypt,Middle East & North Africa,Lower middle income,Egyptian pound,EG
+ERI,Eritrea,State of Eritrea,Sub-Saharan Africa,Low income,Eritrean nakfa,ER
+ESP,Spain,Kingdom of Spain,Europe & Central Asia,High income,Euro,ES
+EST,Estonia,Republic of Estonia,Europe & Central Asia,High income,Euro,EE
+ETH,Ethiopia,Federal Democratic Republic of Ethiopia,Sub-Saharan Africa,Low income,Ethiopian birr,ET
+FIN,Finland,Republic of Finland,Europe & Central Asia,High income,Euro,FI
+FJI,Fiji,Republic of Fiji,East Asia & Pacific,Upper middle income,Fijian dollar,FJ
+FRA,France,French Republic,Europe & Central Asia,High income,Euro,FR
+FRO,Faroe Islands,Faroe Islands,Europe & Central Asia,High income,Danish krone,FO
+FSM,"Micronesia, Fed. Sts.",Federated States of Micronesia,East Asia & Pacific,Upper middle income,U.S. dollar,FM
+GAB,Gabon,Gabonese Republic,Sub-Saharan Africa,Upper middle income,Central African CFA franc,GA
+GBR,United Kingdom,United Kingdom of Great Britain and Northern Ireland,Europe & Central Asia,High income,Pound sterling,GB
+GEO,Georgia,Georgia,Europe & Central Asia,Upper middle income,Georgian lari,GE
+GHA,Ghana,Republic of Ghana,Sub-Saharan Africa,Lower middle income,New Ghanaian cedi,GH
+GIB,Gibraltar,Gibraltar,Europe & Central Asia,High income,Gibraltar pound,GI
+GIN,Guinea,Republic of Guinea,Sub-Saharan Africa,Lower middle income,Guinean franc,GN
+GMB,"Gambia, The",Republic of The Gambia,Sub-Saharan Africa,Low income,Gambian dalasi,GM
+GNB,Guinea-Bissau,Republic of Guinea-Bissau,Sub-Saharan Africa,Low income,West African CFA franc,GW
+GNQ,Equatorial Guinea,Republic of Equatorial Guinea,Sub-Saharan Africa,Upper middle income,Central African CFA franc,GQ
+GRC,Greece,Hellenic Republic,Europe & Central Asia,High income,Euro,GR
+GRD,Grenada,Grenada,Latin America & Caribbean,Upper middle income,East Caribbean dollar,GD
+GRL,Greenland,Greenland,Europe & Central Asia,High income,Danish krone,GL
+GTM,Guatemala,Republic of Guatemala,Latin America & Caribbean,Upper middle income,Guatemalan quetzal,GT
+GUM,Guam,Guam,East Asia & Pacific,High income,U.S. dollar,GU
+GUY,Guyana,Co-operative Republic of Guyana,Latin America & Caribbean,High income,Guyana dollar,GY
+HKG,"Hong Kong SAR, China",Hong Kong Special Administrative Region of the People's Republic of China,East Asia & Pacific,High income,Hong Kong dollar,HK
+HND,Honduras,Republic of Honduras,Latin America & Caribbean,Lower middle income,Honduran lempira,HN
+HRV,Croatia,Republic of Croatia,Europe & Central Asia,High income,Euro,HR
+HTI,Haiti,Republic of Haiti,Latin America & Caribbean,Lower middle income,Haitian gourde,HT
+HUN,Hungary,Hungary,Europe & Central Asia,High income,Hungarian forint,HU
+IDN,Indonesia,Republic of Indonesia,East Asia & Pacific,Upper middle income,Indonesian rupiah,ID
+IMN,Isle of Man,Isle of Man,Europe & Central Asia,High income,Pound sterling,IM
+IND,India,Republic of India,South Asia,Lower middle income,Indian rupee,IN
+IRL,Ireland,Ireland,Europe & Central Asia,High income,Euro,IE
+IRN,"Iran, Islamic Rep.",Islamic Republic of Iran,Middle East & North Africa,Upper middle income,Iranian rial,IR
+IRQ,Iraq,Republic of Iraq,Middle East & North Africa,Upper middle income,Iraqi dinar,IQ
+ISL,Iceland,Republic of Iceland,Europe & Central Asia,High income,Iceland krona,IS
+ISR,Israel,State of Israel,Middle East & North Africa,High income,Israeli new shekel,IL
+ITA,Italy,Italian Republic,Europe & Central Asia,High income,Euro,IT
+JAM,Jamaica,Jamaica,Latin America & Caribbean,Upper middle income,Jamaican dollar,JM
+JOR,Jordan,Hashemite Kingdom of Jordan,Middle East & North Africa,Upper middle income,Jordanian dinar,JO
+JPN,Japan,Japan,East Asia & Pacific,High income,Japanese yen,JP
+KAZ,Kazakhstan,Republic of Kazakhstan,Europe & Central Asia,Upper middle income,Kazakh tenge,KZ
+KEN,Kenya,Republic of Kenya,Sub-Saharan Africa,Lower middle income,Kenyan shilling,KE
+KGZ,Kyrgyz Republic,Kyrgyz Republic,Europe & Central Asia,Lower middle income,Kyrgyz som,KG
+KHM,Cambodia,Kingdom of Cambodia,East Asia & Pacific,Lower middle income,Cambodian riel,KH
+KIR,Kiribati,Republic of Kiribati,East Asia & Pacific,Lower middle income,Australian dollar,KI
+KNA,St. Kitts and Nevis,St. Kitts and Nevis,Latin America & Caribbean,High income,East Caribbean dollar,KN
+KOR,"Korea, Rep.",Republic of Korea,East Asia & Pacific,High income,Korean won,KR
+KWT,Kuwait,State of Kuwait,Middle East & North Africa,High income,Kuwaiti dinar,KW
+LAO,Lao PDR,Lao People's Democratic Republic,East Asia & Pacific,Lower middle income,Lao kip,LA
+LBN,Lebanon,Lebanese Republic,Middle East & North Africa,Lower middle income,Lebanese pound,LB
+LBR,Liberia,Republic of Liberia,Sub-Saharan Africa,Low income,Liberian dollar,LR
+LBY,Libya,Socialist People's Libyan Arab Jamahiriya,Middle East & North Africa,Upper middle income,Libyan dinar,LY
+LCA,St. Lucia,St. Lucia,Latin America & Caribbean,Upper middle income,East Caribbean dollar,LC
+LIE,Liechtenstein,Principality of Liechtenstein,Europe & Central Asia,High income,Swiss franc,LI
+LKA,Sri Lanka,Democratic Socialist Republic of Sri Lanka,South Asia,Upper middle income,Sri Lankan rupee,LK
+LSO,Lesotho,Kingdom of Lesotho,Sub-Saharan Africa,Lower middle income,Lesotho loti,LS
+LTU,Lithuania,Republic of Lithuania,Europe & Central Asia,High income,Euro,LT
+LUX,Luxembourg,Grand Duchy of Luxembourg,Europe & Central Asia,High income,Euro,LU
+LVA,Latvia,Republic of Latvia,Europe & Central Asia,High income,Euro,LV
+MAC,"Macao SAR, China",Macao Special Administrative Region of the People's Republic of China,East Asia & Pacific,High income,Macao pataca,MO
+MAF,St. Martin (French part),St. Martin (French part),Latin America & Caribbean,High income,Euro,MF
+MAR,Morocco,Kingdom of Morocco,Middle East & North Africa,Lower middle income,Moroccan dirham,MA
+MCO,Monaco,Principality of Monaco,Europe & Central Asia,High income,Euro,MC
+MDA,Moldova,Republic of Moldova,Europe & Central Asia,Upper middle income,Moldovan leu,MD
+MDG,Madagascar,Republic of Madagascar,Sub-Saharan Africa,Low income,Malagasy ariary,MG
+MDV,Maldives,Republic of Maldives,South Asia,Upper middle income,Maldivian rufiyaa,MV
+MEX,Mexico,United Mexican States,Latin America & Caribbean,Upper middle income,Mexican peso,MX
+MHL,Marshall Islands,Republic of the Marshall Islands,East Asia & Pacific,Upper middle income,U.S. dollar,MH
+MKD,North Macedonia,Republic of North Macedonia,Europe & Central Asia,Upper middle income,Macedonian denar,MK
+MLI,Mali,Republic of Mali,Sub-Saharan Africa,Low income,West African CFA franc,ML
+MLT,Malta,Republic of Malta,Middle East & North Africa,High income,Euro,MT
+MMR,Myanmar,Republic of the Union of Myanmar,East Asia & Pacific,Lower middle income,Myanmar kyat,MM
+MNE,Montenegro,Montenegro,Europe & Central Asia,Upper middle income,Euro,ME
+MNG,Mongolia,Mongolia,East Asia & Pacific,Upper middle income,Mongolian tugrik,MN
+MNP,Northern Mariana Islands,Commonwealth of the Northern Mariana Islands,East Asia & Pacific,High income,U.S. dollar,MP
+MOZ,Mozambique,Republic of Mozambique,Sub-Saharan Africa,Low income,New Mozambican metical,MZ
+MRT,Mauritania,Islamic Republic of Mauritania,Sub-Saharan Africa,Lower middle income,Mauritanian ouguiya,MR
+MUS,Mauritius,Republic of Mauritius,Sub-Saharan Africa,Upper middle income,Mauritian rupee,MU
+MWI,Malawi,Republic of Malawi,Sub-Saharan Africa,Low income,Malawi kwacha,MW
+MYS,Malaysia,Malaysia,East Asia & Pacific,Upper middle income,Malaysian ringgit,MY
+NAM,Namibia,Republic of Namibia,Sub-Saharan Africa,Lower middle income,Namibian dollar,
+NCL,New Caledonia,New Caledonia,East Asia & Pacific,High income,CFP franc,NC
+NER,Niger,Republic of Niger,Sub-Saharan Africa,Low income,West African CFA franc,NE
+NGA,Nigeria,Federal Republic of Nigeria,Sub-Saharan Africa,Lower middle income,Nigerian naira,NG
+NIC,Nicaragua,Republic of Nicaragua,Latin America & Caribbean,Lower middle income,Nicaraguan gold cordoba,NI
+NLD,Netherlands,Kingdom of the Netherlands,Europe & Central Asia,High income,Euro,NL
+NOR,Norway,Kingdom of Norway,Europe & Central Asia,High income,Norwegian krone,NO
+NPL,Nepal,Nepal,South Asia,Lower middle income,Nepalese rupee,NP
+NRU,Naoero,Republic of Naoero,East Asia & Pacific,High income,Australian dollar,NR
+NZL,New Zealand,New Zealand,East Asia & Pacific,High income,New Zealand dollar,NZ
+OMN,Oman,Sultanate of Oman,Middle East & North Africa,High income,Omani rial,OM
+PAK,Pakistan,Islamic Republic of Pakistan,Middle East & North Africa,Lower middle income,Pakistani rupee,PK
+PAN,Panama,Republic of Panama,Latin America & Caribbean,High income,Panamanian balboa,PA
+PER,Peru,Republic of Peru,Latin America & Caribbean,Upper middle income,Peruvian new sol,PE
+PHL,Philippines,Republic of the Philippines,East Asia & Pacific,Upper middle income,Philippine peso,PH
+PLW,Palau,Republic of Palau,East Asia & Pacific,High income,U.S. dollar,PW
+PNG,Papua New Guinea,The Independent State of Papua New Guinea,East Asia & Pacific,Lower middle income,Papua New Guinea kina,PG
+POL,Poland,Republic of Poland,Europe & Central Asia,High income,Polish zloty,PL
+PRI,Puerto Rico (US),Puerto Rico (US),Latin America & Caribbean,High income,U.S. dollar,PR
+PRK,"Korea, Dem. People's Rep.",Democratic People's Republic of Korea,East Asia & Pacific,Low income,Democratic People's Republic of Korean won,KP
+PRT,Portugal,Portuguese Republic,Europe & Central Asia,High income,Euro,PT
+PRY,Paraguay,Republic of Paraguay,Latin America & Caribbean,Upper middle income,Paraguayan guarani,PY
+PSE,West Bank and Gaza,West Bank and Gaza,Middle East & North Africa,Lower middle income,Israeli new shekel,GZ
+PYF,French Polynesia,French Polynesia,East Asia & Pacific,High income,CFP franc,PF
+QAT,Qatar,State of Qatar,Middle East & North Africa,High income,Qatari riyal,QA
+ROU,Romania,Romania,Europe & Central Asia,High income,New Romanian leu,RO
+RUS,Russian Federation,Russian Federation,Europe & Central Asia,High income,Russian ruble,RU
+RWA,Rwanda,Republic of Rwanda,Sub-Saharan Africa,Low income,Rwandan franc,RW
+SAU,Saudi Arabia,Kingdom of Saudi Arabia,Middle East & North Africa,High income,Saudi Arabian riyal,SA
+SDN,Sudan,Republic of the Sudan,Sub-Saharan Africa,Low income,Sudanese pound,SD
+SEN,Senegal,Republic of Senegal,Sub-Saharan Africa,Lower middle income,West African CFA franc,SN
+SGP,Singapore,Republic of Singapore,East Asia & Pacific,High income,Singapore dollar,SG
+SLB,Solomon Islands,Solomon Islands,East Asia & Pacific,Lower middle income,Solomon Islands dollar,SB
+SLE,Sierra Leone,Republic of Sierra Leone,Sub-Saharan Africa,Low income,Sierra Leonean leone,SL
+SLV,El Salvador,Republic of El Salvador,Latin America & Caribbean,Upper middle income,U.S. dollar,SV
+SMR,San Marino,Republic of San Marino,Europe & Central Asia,High income,Euro,SM
+SOM,"Somalia, Fed. Rep.",Federal Republic of Somalia,Sub-Saharan Africa,Low income,Somali shilling,SO
+SRB,Serbia,Republic of Serbia,Europe & Central Asia,Upper middle income,New Serbian dinar,YF
+SSD,South Sudan,Republic of South Sudan,Sub-Saharan Africa,Low income,South Sudanese Pound,SS
+STP,São Tomé and Principe,Democratic Republic of São Tomé and Principe,Sub-Saharan Africa,Lower middle income,São Tomé and Principe dobra,ST
+SUR,Suriname,Republic of Suriname,Latin America & Caribbean,Upper middle income,Suriname dollar,SR
+SVK,Slovak Republic,Slovak Republic,Europe & Central Asia,High income,Euro,SK
+SVN,Slovenia,Republic of Slovenia,Europe & Central Asia,High income,Euro,SI
+SWE,Sweden,Kingdom of Sweden,Europe & Central Asia,High income,Swedish krona,SE
+SWZ,Eswatini,Kingdom of Eswatini,Sub-Saharan Africa,Lower middle income,Swazi lilangeni,SZ
+SXM,Sint Maarten (Dutch part),Sint Maarten (Dutch part),Latin America & Caribbean,High income,Netherlands Antillean guilder,SX
+SYC,Seychelles,Republic of Seychelles,Sub-Saharan Africa,High income,Seychelles rupee,SC
+SYR,Syrian Arab Republic,Syrian Arab Republic,Middle East & North Africa,Low income,Syrian pound,SY
+TCA,Turks and Caicos Islands,Turks and Caicos Islands,Latin America & Caribbean,High income,U.S. dollar,TC
+TCD,Chad,Republic of Chad,Sub-Saharan Africa,Low income,Central African CFA franc,TD
+TGO,Togo,Republic of Togo,Sub-Saharan Africa,Lower middle income,West African CFA franc,TG
+THA,Thailand,Kingdom of Thailand,East Asia & Pacific,Upper middle income,Thai baht,TH
+TJK,Tajikistan,Republic of Tajikistan,Europe & Central Asia,Lower middle income,Tajik somoni,TJ
+TKM,Turkmenistan,Turkmenistan,Europe & Central Asia,Upper middle income,New Turkmen manat,TM
+TLS,Timor-Leste,Democratic Republic of Timor-Leste,East Asia & Pacific,Lower middle income,U.S. dollar,TP
+TON,Tonga,Kingdom of Tonga,East Asia & Pacific,Upper middle income,Tongan pa'anga,TO
+TTO,Trinidad and Tobago,Republic of Trinidad and Tobago,Latin America & Caribbean,High income,Trinidad and Tobago dollar,TT
+TUN,Tunisia,Republic of Tunisia,Middle East & North Africa,Lower middle income,Tunisian dinar,TN
+TUR,Türkiye,Republic of Türkiye,Europe & Central Asia,Upper middle income,New Turkish lira,TR
+TUV,Tuvalu,Tuvalu,East Asia & Pacific,Upper middle income,Australian dollar,TV
+TZA,Tanzania,United Republic of Tanzania,Sub-Saharan Africa,Lower middle income,Tanzanian shilling,TZ
+UGA,Uganda,Republic of Uganda,Sub-Saharan Africa,Low income,Ugandan shilling,UG
+UKR,Ukraine,Ukraine,Europe & Central Asia,Upper middle income,Ukrainian hryvnia,UA
+URY,Uruguay,Oriental Republic of Uruguay,Latin America & Caribbean,High income,Uruguayan peso,UY
+USA,United States,United States of America,North America,High income,U.S. dollar,US
+UZB,Uzbekistan,Republic of Uzbekistan,Europe & Central Asia,Lower middle income,Uzbek som,UZ
+VCT,St. Vincent and the Grenadines,St. Vincent and the Grenadines,Latin America & Caribbean,Upper middle income,East Caribbean dollar,VC
+VEN,"Venezuela, RB",República Bolivariana de Venezuela,Latin America & Caribbean,Lower middle income,Venezuelan bolivar fuerte,VE
+VGB,British Virgin Islands,British Virgin Islands,Latin America & Caribbean,High income,U.S. dollar,VG
+VIR,Virgin Islands (US),Virgin Islands of the United States,Latin America & Caribbean,High income,U.S. dollar,VI
+VNM,Viet Nam,Socialist Republic of Viet Nam,East Asia & Pacific,Upper middle income,Vietnamese dong,VN
+VUT,Vanuatu,Republic of Vanuatu,East Asia & Pacific,Lower middle income,Vanuatu vatu,VU
+WSM,Samoa,Independent State of Samoa,East Asia & Pacific,Upper middle income,Samoan tala,WS
+XKX,Kosovo,Republic of Kosovo,Europe & Central Asia,Upper middle income,Euro,XK
+YEM,"Yemen, Rep.",Republic of Yemen,Middle East & North Africa,Low income,Yemeni rial,RY
+ZAF,South Africa,Republic of South Africa,Sub-Saharan Africa,Upper middle income,South African rand,ZA
+ZMB,Zambia,Republic of Zambia,Sub-Saharan Africa,Lower middle income,New Zambian kwacha,ZM
+ZWE,Zimbabwe,Republic of Zimbabwe,Sub-Saharan Africa,Lower middle income,Zimbabwean Zimbabwe Gold,ZW

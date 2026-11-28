@@ -1,0 +1,15 @@
+{
+  "rows": 14322,
+  "countries": 217,
+  "year_min": 1960,
+  "year_max": 2025,
+  "duplicates": 0,
+  "invalid_years": 0,
+  "source_rows": 398468,
+  "source_countries_or_entities": 266,
+  "source_indicators": 1498,
+  "verified_indicators": 25,
+  "ml_rows": 11408,
+  "ml_target_year_min": 1961,
+  "ml_target_year_max": 2025
+}

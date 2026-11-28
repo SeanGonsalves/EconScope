@@ -1,0 +1,164 @@
+country_name,region,income_group,cluster
+Albania,Europe & Central Asia,Upper middle income,0
+Armenia,Europe & Central Asia,Upper middle income,0
+Australia,East Asia & Pacific,High income,0
+Austria,Europe & Central Asia,High income,0
+Azerbaijan,Europe & Central Asia,Upper middle income,0
+"Bahamas, The",Latin America & Caribbean,High income,0
+Belarus,Europe & Central Asia,Upper middle income,0
+Belgium,Europe & Central Asia,High income,0
+Belize,Latin America & Caribbean,Upper middle income,0
+Bosnia and Herzegovina,Europe & Central Asia,Upper middle income,0
+Brazil,Latin America & Caribbean,Upper middle income,0
+Brunei Darussalam,East Asia & Pacific,High income,0
+Bulgaria,Europe & Central Asia,High income,0
+Cabo Verde,Sub-Saharan Africa,Upper middle income,0
+Canada,North America,High income,0
+Chile,Latin America & Caribbean,High income,0
+Colombia,Latin America & Caribbean,Upper middle income,0
+Costa Rica,Latin America & Caribbean,High income,0
+Croatia,Europe & Central Asia,High income,0
+Czechia,Europe & Central Asia,High income,0
+Denmark,Europe & Central Asia,High income,0
+El Salvador,Latin America & Caribbean,Upper middle income,0
+Estonia,Europe & Central Asia,High income,0
+Eswatini,Sub-Saharan Africa,Lower middle income,0
+Fiji,East Asia & Pacific,Upper middle income,0
+Finland,Europe & Central Asia,High income,0
+France,Europe & Central Asia,High income,0
+Georgia,Europe & Central Asia,Upper middle income,0
+Germany,Europe & Central Asia,High income,0
+Greece,Europe & Central Asia,High income,0
+Hungary,Europe & Central Asia,High income,0
+Iceland,Europe & Central Asia,High income,0
+Israel,Middle East & North Africa,High income,0
+Italy,Europe & Central Asia,High income,0
+Japan,East Asia & Pacific,High income,0
+"Korea, Rep.",East Asia & Pacific,High income,0
+Latvia,Europe & Central Asia,High income,0
+Lebanon,Middle East & North Africa,Lower middle income,0
+Libya,Middle East & North Africa,Upper middle income,0
+Lithuania,Europe & Central Asia,High income,0
+"Macao SAR, China",East Asia & Pacific,High income,0
+Mauritius,Sub-Saharan Africa,Upper middle income,0
+Mexico,Latin America & Caribbean,Upper middle income,0
+Moldova,Europe & Central Asia,Upper middle income,0
+Montenegro,Europe & Central Asia,Upper middle income,0
+Netherlands,Europe & Central Asia,High income,0
+New Caledonia,East Asia & Pacific,High income,0
+New Zealand,East Asia & Pacific,High income,0
+North Macedonia,Europe & Central Asia,Upper middle income,0
+Norway,Europe & Central Asia,High income,0
+Poland,Europe & Central Asia,High income,0
+Portugal,Europe & Central Asia,High income,0
+Romania,Europe & Central Asia,High income,0
+Russian Federation,Europe & Central Asia,High income,0
+Serbia,Europe & Central Asia,Upper middle income,0
+Slovak Republic,Europe & Central Asia,High income,0
+Slovenia,Europe & Central Asia,High income,0
+South Africa,Sub-Saharan Africa,Upper middle income,0
+Spain,Europe & Central Asia,High income,0
+Sweden,Europe & Central Asia,High income,0
+Switzerland,Europe & Central Asia,High income,0
+Thailand,East Asia & Pacific,Upper middle income,0
+Tonga,East Asia & Pacific,Upper middle income,0
+Tunisia,Middle East & North Africa,Lower middle income,0
+Ukraine,Europe & Central Asia,Upper middle income,0
+United Arab Emirates,Middle East & North Africa,High income,0
+United Kingdom,Europe & Central Asia,High income,0
+United States,North America,High income,0
+Uruguay,Latin America & Caribbean,High income,0
+West Bank and Gaza,Middle East & North Africa,Lower middle income,0
+"Yemen, Rep.",Middle East & North Africa,Low income,0
+Cyprus,Europe & Central Asia,High income,1
+Djibouti,Middle East & North Africa,Lower middle income,1
+"Hong Kong SAR, China",East Asia & Pacific,High income,1
+Ireland,Europe & Central Asia,High income,1
+Luxembourg,Europe & Central Asia,High income,1
+Malta,Middle East & North Africa,High income,1
+Singapore,East Asia & Pacific,High income,1
+Algeria,Middle East & North Africa,Upper middle income,2
+Angola,Sub-Saharan Africa,Lower middle income,2
+Bahrain,Middle East & North Africa,High income,2
+Bangladesh,South Asia,Lower middle income,2
+Benin,Sub-Saharan Africa,Lower middle income,2
+Bhutan,South Asia,Lower middle income,2
+Bolivia,Latin America & Caribbean,Lower middle income,2
+Botswana,Sub-Saharan Africa,Upper middle income,2
+Burkina Faso,Sub-Saharan Africa,Low income,2
+Cambodia,East Asia & Pacific,Lower middle income,2
+Cameroon,Sub-Saharan Africa,Lower middle income,2
+Central African Republic,Sub-Saharan Africa,Low income,2
+Chad,Sub-Saharan Africa,Low income,2
+China,East Asia & Pacific,Upper middle income,2
+Comoros,Sub-Saharan Africa,Lower middle income,2
+"Congo, Dem. Rep.",Sub-Saharan Africa,Low income,2
+"Congo, Rep.",Sub-Saharan Africa,Lower middle income,2
+Cote d'Ivoire,Sub-Saharan Africa,Lower middle income,2
+Dominican Republic,Latin America & Caribbean,Upper middle income,2
+Ecuador,Latin America & Caribbean,Upper middle income,2
+"Egypt, Arab Rep.",Middle East & North Africa,Lower middle income,2
+Equatorial Guinea,Sub-Saharan Africa,Upper middle income,2
+Ethiopia,Sub-Saharan Africa,Low income,2
+Gabon,Sub-Saharan Africa,Upper middle income,2
+"Gambia, The",Sub-Saharan Africa,Low income,2
+Ghana,Sub-Saharan Africa,Lower middle income,2
+Guatemala,Latin America & Caribbean,Upper middle income,2
+Guinea,Sub-Saharan Africa,Lower middle income,2
+Guinea-Bissau,Sub-Saharan Africa,Low income,2
+Haiti,Latin America & Caribbean,Lower middle income,2
+Honduras,Latin America & Caribbean,Lower middle income,2
+India,South Asia,Lower middle income,2
+Indonesia,East Asia & Pacific,Upper middle income,2
+"Iran, Islamic Rep.",Middle East & North Africa,Upper middle income,2
+Iraq,Middle East & North Africa,Upper middle income,2
+Kazakhstan,Europe & Central Asia,Upper middle income,2
+Kenya,Sub-Saharan Africa,Lower middle income,2
+Kuwait,Middle East & North Africa,High income,2
+Kyrgyz Republic,Europe & Central Asia,Lower middle income,2
+Lao PDR,East Asia & Pacific,Lower middle income,2
+Lesotho,Sub-Saharan Africa,Lower middle income,2
+Madagascar,Sub-Saharan Africa,Low income,2
+Malawi,Sub-Saharan Africa,Low income,2
+Malaysia,East Asia & Pacific,Upper middle income,2
+Maldives,South Asia,Upper middle income,2
+Mali,Sub-Saharan Africa,Low income,2
+Mauritania,Sub-Saharan Africa,Lower middle income,2
+Mongolia,East Asia & Pacific,Upper middle income,2
+Morocco,Middle East & North Africa,Lower middle income,2
+Mozambique,Sub-Saharan Africa,Low income,2
+Namibia,Sub-Saharan Africa,Lower middle income,2
+Nepal,South Asia,Lower middle income,2
+Nicaragua,Latin America & Caribbean,Lower middle income,2
+Niger,Sub-Saharan Africa,Low income,2
+Oman,Middle East & North Africa,High income,2
+Pakistan,Middle East & North Africa,Lower middle income,2
+Panama,Latin America & Caribbean,High income,2
+Paraguay,Latin America & Caribbean,Upper middle income,2
+Peru,Latin America & Caribbean,Upper middle income,2
+Philippines,East Asia & Pacific,Upper middle income,2
+Qatar,Middle East & North Africa,High income,2
+Rwanda,Sub-Saharan Africa,Low income,2
+Samoa,East Asia & Pacific,Upper middle income,2
+Sao Tome and Principe,Sub-Saharan Africa,Lower middle income,2
+Saudi Arabia,Middle East & North Africa,High income,2
+Senegal,Sub-Saharan Africa,Lower middle income,2
+Sierra Leone,Sub-Saharan Africa,Low income,2
+Solomon Islands,East Asia & Pacific,Lower middle income,2
+Sri Lanka,South Asia,Upper middle income,2
+Suriname,Latin America & Caribbean,Upper middle income,2
+Tajikistan,Europe & Central Asia,Lower middle income,2
+Tanzania,Sub-Saharan Africa,Lower middle income,2
+Timor-Leste,East Asia & Pacific,Lower middle income,2
+Togo,Sub-Saharan Africa,Lower middle income,2
+Turkiye,Europe & Central Asia,Upper middle income,2
+Uganda,Sub-Saharan Africa,Low income,2
+Uzbekistan,Europe & Central Asia,Lower middle income,2
+Vanuatu,East Asia & Pacific,Lower middle income,2
+Viet Nam,East Asia & Pacific,Upper middle income,2
+Zambia,Sub-Saharan Africa,Lower middle income,2
+Zimbabwe,Sub-Saharan Africa,Lower middle income,2
+Argentina,Latin America & Caribbean,Upper middle income,3
+South Sudan,Sub-Saharan Africa,Low income,3
+Sudan,Sub-Saharan Africa,Low income,3
+"Venezuela, RB",Latin America & Caribbean,Lower middle income,3
