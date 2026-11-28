@@ -72,9 +72,7 @@ The complete code-to-column mapping and source descriptions are in [DATA_DICTION
 ```text
 EconScope/
 ├── data/
-│   ├── raw/                 # Supplied and user-downloaded WDI source files
 │   ├── processed/           # Analytical panel, ML panel and metadata reports
-│   └── external/            # Reserved for genuinely external supporting files
 ├── notebooks/               # Nine ordered analysis notebooks
 ├── src/                     # Reusable data, analysis, statistics and model code
 ├── reports/
